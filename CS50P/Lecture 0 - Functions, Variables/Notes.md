@@ -1,5 +1,6 @@
 9:25 PM
 11-Dec-26
+https://www.youtube.com/watch?v=OvKCESUCWII
 
 Functions: Action that allows humans to get the computer to do things.
 Arguments: Input to a function. Influences it in some way.
